@@ -1,0 +1,1 @@
+package com.ninja.hrm.constant.endpoints;
